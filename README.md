@@ -1,4 +1,5 @@
 ![折颜主题预览](screenshot.png)
+![弹窗效果](assets/images/QQ_2026-12-04_14-25-33.jpg)
 
 # ZheYan — 免费版摄影作品集 WordPress 主题
 
