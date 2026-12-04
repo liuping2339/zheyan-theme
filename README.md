@@ -1,3 +1,5 @@
+![折颜主题预览](screenshot.png)
+
 # ZheYan — 免费版摄影作品集 WordPress 主题
 
 > 由折颜（ZheYan）制作 · 免费使用、自由修改 · 当前版本 3.9.1
