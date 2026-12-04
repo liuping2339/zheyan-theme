@@ -8,7 +8,6 @@
 
 这是发布于 GitHub 的源码版本。与 WordPress.org 目录版本相比，**本版本保留了作者的推广信息**：X 账号 [`@SY_SS521`](https://x.com/SY_SS521)、联系邮箱 `530672846@qq.com`，以及首页/弹窗/文章页中的「一键三连，助力 ZheYan」推广卡片；其他代码、安全加固与 WordPress 规范修复均与 WordPress.org 版本一致。
 
-如需提交到 WordPress.org，请使用不含上述推广信息的合规版本。
 
 **作者联系方式**：X <https://x.com/SY_SS521> · Email <530672846@qq.com>
 
@@ -123,28 +122,6 @@ zheyan/
 --display     英文标题字体  --zh           中文字体
 --sans        正文字体      --contact-bg   联系板块背景
 ```
-
-### inc/data.php 常用函数
-
-| 函数 | 用途 |
-| --- | --- |
-| `zheyan_opt( $key, $default )` | 读取后台设置 |
-| `zheyan_get_meta( $id, $key )` | 读取作品元数据（兼容旧字段） |
-| `zheyan_image_url( $name )` | 内置图片名转 URL（识别带扩展名的文件名） |
-| `zheyan_series()` / `zheyan_gallery()` | 书架 / 首页书架数据 |
-| `zheyan_render_photo_grid()` | 渲染作品网格，含分类筛选与提示词摘要 |
-| `zheyan_render_post_list()` | 渲染作品列表模式 |
-| `zheyan_post_prompt()` / `zheyan_prompt_excerpt()` | 读取 / 截断提示词 |
-| `zheyan_section_bg()` / `zheyan_dark_section_color()` | 附加板块背景色及夜间版配色 |
-| `zheyan_modal_payload()` | 输出作品弹窗 JSON 数据 |
-
-### 修改时请注意
-
-- **`csf/` 是第三方框架，不要修改**；后台选项改 `inc/options.php` 即可。
-- **改了版本号要同步三处**：`style.css` 的 `Version:`、`functions.php` 的资源版本号、`inc/post-meta.php` 的资源版本号，避免浏览器缓存旧样式。
-- **`style.css` 只保留主题头**，实际样式在 `assets/css/app.css`；往 `style.css` 里写样式不会生效。
-- 图片容器 `.as-contact-figure` 背景为 `transparent`，透明 PNG 会直接透出板块背景色；若要改底色，改 `--contact-bg`，不要给容器写死背景。
-- 提示词只读取文章编辑页「生成提示词」字段；文章正文是介绍，不会被当作提示词。
 
 ## 五、许可与作者
 
