@@ -1,0 +1,336 @@
+/* ZheYan theme settings page */
+.as-wrap {
+  max-width: 1100px;
+}
+
+.as-intro {
+  color: #646970;
+  margin-top: 4px;
+}
+
+.as-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 22px 0 0;
+  border-bottom: 1px solid #c3c4c7;
+}
+
+.as-tab {
+  padding: 10px 16px;
+  text-decoration: none;
+  color: #50575e;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+
+.as-tab:hover {
+  color: #135e96;
+}
+
+.as-tab.is-active {
+  color: #1d2327;
+  border-bottom-color: #2271b1;
+}
+
+.as-panel {
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-top: 0;
+  padding: 20px 24px 8px;
+  margin-bottom: 18px;
+}
+
+.as-panel h2 {
+  font-size: 16px;
+  margin: 8px 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dcdcde;
+}
+
+.as-panel h2:not(:first-child) {
+  margin-top: 34px;
+}
+
+.as-panel .form-table th {
+  width: 200px;
+  font-weight: 600;
+}
+
+.as-panel .form-table td input[type="text"] {
+  min-width: 320px;
+}
+
+/* image field */
+.as-image-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.as-image-preview {
+  width: 84px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #c3c4c7;
+  background: #f0f0f1;
+  flex: none;
+}
+
+.as-image-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+/* repeaters */
+.as-repeater {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.as-row {
+  border: 1px solid #c3c4c7;
+  background: #f6f7f7;
+  border-radius: 4px;
+}
+
+.as-row-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-bottom: 1px solid #dcdcde;
+  background: #f0f0f1;
+}
+
+.as-row-handle {
+  color: #a7aaad;
+  cursor: default;
+  font-size: 14px;
+  letter-spacing: -2px;
+}
+
+.as-row-title {
+  flex: 1;
+  font-size: 13px;
+}
+
+.as-row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.as-row-actions .button-link {
+  text-decoration: none;
+  color: #2271b1;
+  font-size: 13px;
+}
+
+.as-row-actions .as-row-remove {
+  color: #b32d2e;
+}
+
+.as-row-body {
+  display: flex;
+  gap: 18px;
+  padding: 14px;
+}
+
+.as-row-image {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  flex: none;
+}
+
+.as-row-image .as-image-preview {
+  width: 64px;
+  height: 86px;
+}
+
+.as-row-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+  flex: 1;
+}
+
+.as-row-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #50575e;
+}
+
+.as-row-fields label.as-wide {
+  grid-column: 1 / -1;
+}
+
+.as-row-fields input[type="text"] {
+  min-width: 0 !important;
+  width: 100%;
+}
+
+.as-row-fields label.as-check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  color: #1d2327;
+  font-size: 13px;
+}
+
+.as-repeater + .as-add-row,
+.as-add-row {
+  margin: 4px 0 12px;
+}
+
+@media (max-width: 782px) {
+  .as-row-body {
+    flex-direction: column;
+  }
+
+  .as-row-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .as-panel .form-table th {
+    width: auto;
+  }
+}
+
+/* Post work-info metabox */
+.as-meta-tip {
+  color: #646970;
+  font-size: 12px;
+  margin: 4px 0 16px;
+}
+
+.as-meta-row {
+  margin-bottom: 16px;
+}
+
+.as-meta-row > label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.as-meta-row textarea {
+  width: 100%;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.as-gallery-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.as-gallery-item {
+  position: relative;
+  display: block;
+  width: 84px;
+  height: 84px;
+  border: 1px solid #c3c4c7;
+  background: #f0f0f1;
+}
+
+.as-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.as-gallery-remove {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #c3c4c7;
+  background: #fff;
+  color: #b32d2e;
+  cursor: pointer;
+  line-height: 17px;
+}
+
+/* CSF theme options — compact, normal admin typography */
+.csf-options {
+  font-size: 12px;
+}
+
+.csf-options .csf-header h1 {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.csf-options .csf-nav ul li a,
+.csf-options .csf-nav ul li .csf-submenu li a {
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 10px 12px;
+}
+
+.csf-options .csf-section-title h3 {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.csf-options .csf-field.csf-section-description {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* CSF leaves field labels unstyled, so h4 inherits a large default size */
+.csf-options .csf-field .csf-title h4 {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.csf-options .csf-field .csf-subtitle-text,
+.csf-options .csf-field .csf-desc-text,
+.csf-options .csf-field .csf-before-text,
+.csf-options .csf-field .csf-after-text {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.csf-options .csf-fieldset,
+.csf-options input,
+.csf-options select,
+.csf-options textarea,
+.csf-options button,
+.csf-options .csf-field-switcher label,
+.csf-options .csf-field-checkbox label,
+.csf-options .csf-field-radio label {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.csf-options .csf-search input,
+.csf-options .csf-save,
+.csf-options .csf-footer {
+  font-size: 12px;
+}
+
+@media (max-width: 782px) {
+  .csf-options .csf-field .csf-title h4,
+  .csf-options .csf-section-title h3 {
+    font-size: 12px;
+  }
+}
