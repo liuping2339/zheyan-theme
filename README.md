@@ -1,6 +1,6 @@
 ![折颜主题预览](screenshot.png)
 ![弹窗效果](assets/images/QQ_2026-12-04_14-25-33.jpg)
-
+演示站点：https://demo.aifens.net/
 # ZheYan — 免费版摄影作品集 WordPress 主题
 
 > 由折颜（ZheYan）制作 · 免费使用、自由修改 · 当前版本 3.9.1
